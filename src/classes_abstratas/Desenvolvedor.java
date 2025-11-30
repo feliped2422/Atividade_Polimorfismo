@@ -1,0 +1,12 @@
+package classes_abstratas;
+public class Desenvolvedor extends Funcionario {
+
+    public Desenvolvedor(double salarioBase) {
+        super(salarioBase);
+    }
+
+    @Override
+    public double calcularSalarioFinal() {
+        return salarioBase * 1.10; // bônus de 10%
+    }
+}
